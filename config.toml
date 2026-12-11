@@ -1,4 +1,2 @@
-title = "Крипторынок · Kraken"
-source = "live"
-pairs = ["XBTUSD", "ETHUSD"]
-timeout_seconds = 5
+title = "Блоки Ethereum"
+rpc_url = "https://ethereum-rpc.publicnode.com"
